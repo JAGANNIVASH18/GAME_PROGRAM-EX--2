@@ -1,7 +1,10 @@
-## EX No : 2 
-## Create a player movement using character, collectable, player health and score
-### Name : JAGANNIVASH U M
-### Reg No : 212224240059
+# GAME PROGRAMMING - EX - 2
+
+## EXP - 2 Create a player movement using character, collectable, player health and score.
+
+### Name : IRFAN KHAN
+### Reg no : 212224230097
+
 ## Aim
 Create a playable third-person character in Unreal Engine that can move and run, collect coin-like collectibles, track a Score and Player Health, and display both on-screen (UI). 
 
@@ -86,13 +89,34 @@ Create a playable third-person character in Unreal Engine that can move and run,
 
 ## Output:
 
-<img width="516" height="215" alt="op1" src="https://github.com/user-attachments/assets/5c6e4a3a-96c3-417e-a0f6-25b811b00d4d" />
+### Health Updating function:
 
-<img width="1920" height="1200" alt="op2" src="https://github.com/user-attachments/assets/cceb1445-dc4a-4684-8612-4f3108ec197f" />
+<img width="1427" height="737" alt="update_health_function" src="https://github.com/user-attachments/assets/6dd45b4c-0901-40d9-85ce-b0d65996ae26" />
 
-<img width="1920" height="1200" alt="op3" src="https://github.com/user-attachments/assets/6ef5500d-22c7-418a-8503-36f6a820fcb2" />
+### UI Designer:
 
-<img width="1182" height="572" alt="op4" src="https://github.com/user-attachments/assets/0f31a53a-274f-4ba4-8ff4-7a818b6c2c8b" />
+<img width="962" height="633" alt="Designer" src="https://github.com/user-attachments/assets/b4f79fab-836b-4711-bde3-85eed3d36ccb" />
+
+### Add to viewport:
+
+<img width="1141" height="686" alt="Adding Health WIdget to viewport" src="https://github.com/user-attachments/assets/762e0b0a-e593-4166-bd40-d45235332c4c" />
+
+### Coin Actor:
+
+<img width="1917" height="1020" alt="BP_Actor_Coin" src="https://github.com/user-attachments/assets/2399e9fc-c86a-44bd-9545-bc6505f94144" />
+
+### UI:
+
+<img width="922" height="618" alt="Score widget" src="https://github.com/user-attachments/assets/e8153630-e6a0-415d-bb8c-3ac10a684845" />
+
+### Score Function:
+
+<img width="1187" height="570" alt="Update_Score" src="https://github.com/user-attachments/assets/13315787-3774-4b25-86f1-bd08106154b6" />
+
+### Display:
+
+<img width="827" height="612" alt="BP_thirdPerson" src="https://github.com/user-attachments/assets/a5ac8839-f71b-4c1f-997e-485186fcec1b" />
+
 
 ## RESULT
 The AI character successfully roams within the defined NavMesh area, choosing random destinations at intervals using the Behavior Tree logic.
