@@ -2,8 +2,8 @@
 
 ## EXP - 2 Create a player movement using character, collectable, player health and score.
 
-### Name : IRFAN KHAN
-### Reg no : 212224230097
+### Name : JAGANNIVASH U M
+### Reg no : 212224240059
 
 ## Aim
 Create a playable third-person character in Unreal Engine that can move and run, collect coin-like collectibles, track a Score and Player Health, and display both on-screen (UI). 
